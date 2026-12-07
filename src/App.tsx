@@ -7,6 +7,7 @@ import { IntroView } from './components/IntroView';
 import { WorkspaceView } from './components/WorkspaceView';
 import { TrainingView } from './components/TrainingView';
 import { RolesView } from './components/RolesView';
+import { ButterflyGuide } from './components/ButterflyGuide';
 import {
   AddTaskModal,
   AuthModal,
@@ -1159,6 +1160,12 @@ export default function App() {
           );
         })}
       </div>
+
+      <ButterflyGuide
+        currentUser={currentUser}
+        onOpenAuth={() => setAuthModalOpen(true)}
+        onNavigateTab={setActiveTab}
+      />
     </div>
   );
 }

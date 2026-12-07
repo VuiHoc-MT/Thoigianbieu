@@ -2152,3 +2152,55 @@ html.midnight {
     break-inside: avoid;
   }
 }
+
+/* Butterfly Guide Animations */
+.butterfly-float {
+  animation: butterflyFloat 3.5s ease-in-out infinite;
+}
+
+.butterfly-wings {
+  animation: butterflyFlap 0.9s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+@keyframes butterflyFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes butterflyFlap {
+  0% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0.82);
+  }
+}
+
+/* Surface Card & Form Controls Visibility (RolesView, TrainingView, IntroView) */
+.surface-card {
+  background-color: rgba(12, 38, 22, 0.84);
+  border: 2px solid rgba(74, 222, 128, 0.38);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.surface-card input:not([type='range']):not([type='checkbox']):not([type='radio']),
+.surface-card select,
+.surface-card textarea {
+  background-color: rgba(8, 26, 15, 0.92);
+  border: 1.5px solid rgba(74, 222, 128, 0.35);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.surface-card input:focus,
+.surface-card select:focus,
+.surface-card textarea:focus {
+  border-color: #4ade80;
+  outline: none;
+}
