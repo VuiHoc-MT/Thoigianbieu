@@ -1,0 +1,6 @@
+{
+  "name": "AI Scheduler Pro",
+  "description": "Tự động phân tích file .TXT, xếp thời khóa biểu theo Role & Giờ Vàng, tự huấn luyện từ phản hồi và đồng bộ Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
