@@ -666,8 +666,8 @@ html.midnight {
 
 /* --- Cards --- */
 .card {
-  background-color: var(--cp-bg-card);
-  border: 1px solid var(--cp-border);
+  background-color: rgba(12, 38, 22, 0.78);
+  border: 2px solid rgba(74, 222, 128, 0.35);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
   transition: all var(--duration-normal) var(--ease-snap);
